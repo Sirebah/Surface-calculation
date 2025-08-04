@@ -28,7 +28,17 @@ public class PointMapper {
             points.add(new Point(coordinates.get(4), coordinates.get(5)));
         }
 
+        if (coordinates.size() == 8) {
+            points.add(new Point(coordinates.get(0), coordinates.get(1)));
+            points.add(new Point(coordinates.get(2), coordinates.get(3)));
+            points.add(new Point(coordinates.get(4), coordinates.get(5)));
+            points.add(new Point(coordinates.get(6), coordinates.get(7)));
+
+        }
+
+
         return points;
+
 
 
     }
